@@ -1,0 +1,25 @@
+{
+  "name": "power-monitor-unified-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Unified Power Monitor electricity management frontend with role-based dashboards.",
+  "scripts": {
+    "dev": "vite --port=5173 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --port=4173 --host=0.0.0.0",
+    "scope-css": "node scripts/scope-css.mjs"
+  },
+  "dependencies": {
+    "@vis.gl/react-google-maps": "^1.10.2",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-router-dom": "^6.30.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.1.1",
+    "vite": "^8.3.0"
+  }
+}

@@ -1,0 +1,22 @@
+# Never commit data, models, reports, caches or the venv.
+.env
+.pytest_cache/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.xlsx
+work/
+reports/
+venv/
+__pycache__/
+*.pyc
+*.part
+*.done
+
+# Frontend
+node_modules/
+dist/
+.gmp_cache/
+.aistudio/
+*.log

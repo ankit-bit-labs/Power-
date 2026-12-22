@@ -1,0 +1,6 @@
+{
+  "name": "POWER MONITOR – AUTHORITY PORTAL",
+  "description": "Higher authority electricity management dashboard for monitoring power consumption, managing consumer complaints, tracking SLA deadlines, geographic monitoring, division performance, Excel reporting, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

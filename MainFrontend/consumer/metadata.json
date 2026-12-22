@@ -1,0 +1,6 @@
+{
+  "name": "Power Monitor – Consumer Portal",
+  "description": "Electricity consumer dashboard for tracking meter readings, analyzing kWh consumption, managing notifications, updating account details, and submitting support complaints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,222 @@
+/* ==========================================================================
+   POWER MONITOR – AUTHORITY PORTAL
+   Design System Tokens (Pure CSS3 — No Tailwind / No UI Frameworks)
+   ========================================================================== */
+
+:root {
+  /* Dark Navy Foundation */
+  --bg-deep: #050b18;
+  --bg-navy: #081226;
+  --bg-navy-elevated: #0c1a36;
+  --bg-surface: rgba(14, 28, 56, 0.72);
+  --bg-surface-strong: rgba(16, 33, 66, 0.92);
+  --bg-surface-hover: rgba(24, 46, 89, 0.78);
+  --bg-input: rgba(7, 17, 36, 0.85);
+  --bg-sidebar: rgba(6, 14, 30, 0.94);
+
+  /* Electric Blue Highlights */
+  --accent-blue: #38bdf8;
+  --accent-blue-bright: #60cfff;
+  --accent-blue-deep: #2563eb;
+  --accent-blue-glow: rgba(56, 189, 248, 0.18);
+  --accent-blue-soft: rgba(56, 189, 248, 0.12);
+
+  /* Hairline Borders */
+  --border-subtle: rgba(148, 179, 224, 0.14);
+  --border-strong: rgba(56, 189, 248, 0.28);
+  --border-divider: rgba(148, 179, 224, 0.1);
+
+  /* Semantic Status Colors */
+  --status-green: #22c55e;
+  --status-green-soft: rgba(34, 197, 94, 0.14);
+  --status-green-border: rgba(34, 197, 94, 0.34);
+
+  --status-yellow: #eab308;
+  --status-yellow-soft: rgba(234, 179, 8, 0.14);
+  --status-yellow-border: rgba(234, 179, 8, 0.34);
+
+  --status-red: #ef4444;
+  --status-red-soft: rgba(239, 68, 68, 0.14);
+  --status-red-border: rgba(239, 68, 68, 0.38);
+
+  /* Typography */
+  --text-primary: #f1f5fb;
+  --text-secondary: #a9bcd6;
+  --text-muted: #6f86a8;
+  --text-inverse: #050b18;
+
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Layout Dimensions */
+  --sidebar-width: 256px;
+  --topbar-height: 68px;
+  --mobile-topbar-height: 54px;
+  --mobile-bottomnav-height: 62px;
+
+  /* Elevation & Transitions */
+  --shadow-card: 0 8px 28px rgba(2, 6, 18, 0.35);
+  --shadow-popover: 0 18px 48px rgba(1, 5, 16, 0.62);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 150ms;
+  --t-base: 220ms;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(ellipse 80% 55% at 12% 0%, rgba(37, 99, 235, 0.16), transparent 60%),
+    radial-gradient(ellipse 65% 45% at 92% 10%, rgba(56, 189, 248, 0.1), transparent 55%),
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgba(14, 165, 233, 0.08), transparent 60%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-display);
+  margin: 0;
+  color: var(--text-primary);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(6, 14, 30, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(111, 134, 168, 0.35);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.55);
+}
+
+/* Animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-view {
+  animation: fadeSlideUp 220ms var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

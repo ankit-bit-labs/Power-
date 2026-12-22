@@ -1,0 +1,6 @@
+{
+  "name": "POWER MONITOR – Field Worker Portal",
+  "description": "Mobile-first electricity department field-worker portal for managing assigned complaints, urgencies, complaint locations, work confirmations, and department reporting.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

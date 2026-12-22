@@ -1,0 +1,6 @@
+{
+  "name": "Power Monitor – Analytics Portal",
+  "description": "Electricity analytics and grid monitoring portal for consumption tracking, area-wise deep analysis, peak demand comparison, abnormal consumption review, transformer monitoring, weather correlation, and department report transfer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

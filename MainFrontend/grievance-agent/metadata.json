@@ -1,0 +1,6 @@
+{
+  "name": "POWER MONITOR – Grievance Agent Portal",
+  "description": "Electricity department grievance agent management portal for analyzing complaints, monitoring transformers, tracking divisions, assigning ground-level employees, and transferring reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

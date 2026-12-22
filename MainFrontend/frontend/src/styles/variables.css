@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Power Monitor unified design tokens (prefixed --pm-* to avoid colliding
+   with the scoped variables used inside the migrated legacy modules).
+   ========================================================================== */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --pm-bg: #040b1a;
+  --pm-bg-soft: #071226;
+  --pm-bg-panel: rgba(9, 20, 42, 0.86);
+  --pm-bg-panel-strong: rgba(11, 24, 50, 0.96);
+  --pm-bg-elevated: #0d1b36;
+  --pm-surface: rgba(15, 29, 58, 0.72);
+  --pm-surface-hover: rgba(32, 55, 98, 0.55);
+  --pm-surface-active: rgba(246, 196, 83, 0.12);
+
+  /* Lines */
+  --pm-border: rgba(148, 163, 184, 0.16);
+  --pm-border-strong: rgba(148, 163, 184, 0.3);
+  --pm-border-accent: rgba(246, 196, 83, 0.42);
+
+  /* Text */
+  --pm-text: #e9f0ff;
+  --pm-text-soft: #b9c6e2;
+  --pm-muted: #8496b8;
+
+  /* Brand palette (dark grid + temple gold) */
+  --pm-accent: #f6c453;
+  --pm-accent-strong: #ffd97a;
+  --pm-accent-ink: #221703;
+  --pm-accent-glow: rgba(246, 196, 83, 0.24);
+  --pm-info: #38bdf8;
+  --pm-success: #4ade80;
+  --pm-warning: #fbbf24;
+  --pm-danger: #fb7185;
+  --pm-violet: #a78bfa;
+
+  /* Radii & shadows */
+  --pm-radius-sm: 10px;
+  --pm-radius: 14px;
+  --pm-radius-lg: 20px;
+  --pm-shadow: 0 24px 60px rgba(2, 8, 23, 0.52);
+  --pm-shadow-soft: 0 10px 26px rgba(2, 8, 23, 0.28);
+
+  /* Typography */
+  --pm-font: 'Plus Jakarta Sans', 'Manrope', 'Public Sans', system-ui, -apple-system,
+    'Segoe UI', sans-serif;
+  --pm-font-display: 'Manrope', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --pm-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  /* Shell metrics */
+  --pm-sidebar-width: 284px;
+  --pm-sidebar-compact: 86px;
+  --pm-navbar-height: 72px;
+
+  /* Motion */
+  --pm-transition: 180ms ease;
+  --pm-transition-slow: 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}

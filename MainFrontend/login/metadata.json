@@ -1,0 +1,6 @@
+{
+  "name": "Konark Login",
+  "description": "A futuristic Konark Sun Temple inspired login experience combining ancient heritage with modern glassmorphism, rotating wheel art, and flowing particle waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
